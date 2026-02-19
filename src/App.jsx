@@ -12,25 +12,29 @@ import WinterTreks from './Components/Pages/WinterTreks.jsx';
 import WildlifeTours from './Components/Pages/WildlifeTours.jsx';
 import SpiritualTours from './Components/Pages/SpiritualTours.jsx';
 import OurStory from './Components/Pages/OurStory.jsx';
+import Footer from './Components/Footer.jsx';
 
 function App() {
   return (
     <BrowserRouter>
-      <div className="dark:bg-gray-900 min-h-screen">
+      <div className="dark:bg-gray-900 min-h-screen flex flex-col">
         <Header />
         <SecondaryNav />
-        <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/treks" element={<PopularTreksPage />} />
-          <Route path="/adventure-sports" element={<AdventureSports />} />
-          <Route path="/rent-gear" element={<RentGear />} />
-          <Route path="/upcoming-treks" element={<UpcomingTreks />} />
-          <Route path="/trekking-courses" element={<TrekkingCourses />} />
-          <Route path="/winter-treks" element={<WinterTreks />} />
-          <Route path="/wildlife-tours" element={<WildlifeTours />} />
-          <Route path="/spiritual-tours" element={<SpiritualTours />} />
-          <Route path="/our-story" element={<OurStory />} />
-        </Routes>
+        <main className="flex-1">
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/treks" element={<PopularTreksPage />} />
+            <Route path="/adventure-sports" element={<AdventureSports />} />
+            <Route path="/rent-gear" element={<RentGear />} />
+            <Route path="/upcoming-treks" element={<UpcomingTreks />} />
+            <Route path="/trekking-courses" element={<TrekkingCourses />} />
+            <Route path="/winter-treks" element={<WinterTreks />} />
+            <Route path="/wildlife-tours" element={<WildlifeTours />} />
+            <Route path="/spiritual-tours" element={<SpiritualTours />} />
+            <Route path="/our-story" element={<OurStory />} />
+          </Routes>
+        </main>
+        <Footer />
       </div>
     </BrowserRouter>
   )
